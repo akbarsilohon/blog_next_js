@@ -1,0 +1,29 @@
+{
+  "name": "blog_next_js",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "predev": "npm run build:index",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "build:index": "node scripts/build-content-index.js"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}
