@@ -1,0 +1,57 @@
+---
+namaSitus: "Blog NextJs"
+tagLine: "Tutorial NextJs By Silohon"
+separator: "|"
+baseUrl: "https://www.silohon.com"
+homeDeskripsi: "Situs ini adalah hasil belajar bareng di silohon.com"
+ogImage: "/sites/og-image.jpg"
+avatar: "/sites/avatar.webp"
+author: "Akbar Silohon"
+faviconSitus: "/favicon.ico"
+logoHeader: "/next.svg"
+navLinks:
+  - name: "Home"
+    url: "/"
+flexboxMenus:
+  - name: "Home"
+    url: "/"
+  - name: "Tutorial Koding"
+    url: "/tutorial"
+    submenus:
+      - name: "Fundamental Programming"
+        url: "/tutorial/fundamental-programming"
+      - name: "Tutorial Next Js"
+        url: "/tutorial/next-js"
+siteFooter:
+  footerLogo: "/next.svg"
+  footerDesc: "Catatan perjalanan belajar coding, berbagi tutorial, dan berbagai eksperimen dalam membangun sesuatu dengan kode."
+  footerWidgets:
+    - name: "Link Cepat"
+      items:
+        - name: "Home"
+          url: "/"
+        - name: "Blog"
+          url: "/blog"
+        - name: "Tutorial"
+          url: "/tutorial"
+    - name: "Halaman"
+      items:
+        - name: "Tentang"
+          url: "/tentang"
+        - name: "Disclaimer"
+          url: "/disclaimer"
+        - name: "Kebijakan Privasi"
+          url: "/kebijakan-privasi"
+    - name: "Support"
+      items:
+        - name: "Kontak"
+          url: "/kontak"
+        - name: "email"
+          url: "mailto:akbarsilohon@gmail.com"
+        - name: "Telegram"
+          url: "https://t.me/silohon94"
+        - name: "Instagram"
+          url: "https://www.instagram.com/akbar.silohon/"
+        - name: "Github"
+          url: "https://github.com/akbarsilohon"
+---
