@@ -3,6 +3,7 @@ import { Suspense } from 'react';
 import { KonfigurasiSitus } from '@/libs/Option';
 import { Header, HeaderSkeleton } from '@/components/Header';
 import Footer from '@/components/Footer';
+import '@/style/main.css';
 
 export default function RootLayout({ children } : {children: ReactNode;}){
   const config = KonfigurasiSitus();
@@ -16,7 +17,7 @@ export default function RootLayout({ children } : {children: ReactNode;}){
       <Suspense fallback={<HeaderSkeleton />}>
         <Header config={config} />
       </Suspense>
-      <main id="main-content" className="container">
+      <main id="main-content" className="container-xl">
         {children}
       </main>
       <Footer config={config} />

@@ -76,7 +76,6 @@ export function Header({config}){
                     {config.flexboxMenus?.map((menu, idx) => (
                         <div key={idx} className="flexboxGroup">
                             <Link href={menu.url || '#'} className="flexboxItem">
-                                {menu.icon && <i className={`${menu.icon}`}></i>}
                                 <span className="TextMenu">{menu.name}</span>
                             </Link>
 
