@@ -62,4 +62,12 @@ siteFooter:
           url: "https://www.instagram.com/akbar.silohon/"
         - name: "Github"
           url: "https://github.com/akbarsilohon"
+
+heroSite:
+  image: "/next-js.jpg"
+  badge: "Tutorial"
+  title: "Blog tutorial belajar ngoding bareng Silohon.com"
+  tagLine: "Belajar coding mudah dan terarah melalui tutorial, eksperimen, dan pengalaman membangun project website."
+  textAction: "Mulai Belajar"
+  linkAction: "/blog"
 ---

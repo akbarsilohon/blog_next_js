@@ -1,15 +1,26 @@
 {
     "posts": [
         {
-            "title": "Belajar Next Js di Silohon",
-            "date": "2026-12-06T20:52:02+07:00",
-            "description": "",
-            "category": "Next Js",
+            "title": "Apa Itu Programming? dan Bagaimana Cara Kerjanya?",
+            "date": "2026-12-15T01:58:40+07:00",
+            "description": "Mengenal apa itu programming, bagaimana cara kerjanya, dan kenapa programming menjadi salah satu kemampuan penting di dunia teknologi.",
+            "category": "Fundamental",
             "type": "post",
-            "thumbnail": "/uploads/posts/next-js/2026/12/belajar-next-js-di-silohon/",
-            "slug": "belajar-next-js-di-silohon",
-            "filePath": "2026/12/belajar-next-js-di-silohon.md",
-            "updatedAt": "2026-12-06T20:56:19+07:00"
+            "thumbnail": "/uploads/posts/fundamental/2026/12/apa-itu-programming/thumbnail.webp",
+            "slug": "apa-itu-programming",
+            "filePath": "2026/12/apa-itu-programming.md",
+            "updatedAt": "2026-12-15T01:59:54+07:00"
+        },
+        {
+            "title": "Mengenal Apa Itu Algoritma Dalam Programming",
+            "date": "2026-12-15T01:56:30+07:00",
+            "description": "Mengenal apa itu algoritma dalam programming, cara kerjanya, dan contoh sederhana penerapannya dalam kehidupan sehari-hari.",
+            "category": "Fundametal",
+            "type": "post",
+            "thumbnail": "/uploads/posts/fundametal/2026/12/apa-itu-algoritma/thumbnail.webp",
+            "slug": "apa-itu-algoritma",
+            "filePath": "2026/12/apa-itu-algoritma.md",
+            "updatedAt": "2026-12-15T01:57:37+07:00"
         }
     ],
     "pages": []
