@@ -53,7 +53,7 @@ export function HomeRecentPosts({posts}){
                 ))}
             </div>
 
-            <Link href="/blo" className="section_goto">
+            <Link href="/blog" className="section_goto">
                 Lihat Semua
             </Link>
         </section>
