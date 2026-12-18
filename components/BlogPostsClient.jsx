@@ -51,7 +51,7 @@ export function BlogPostClient({ initialPosts = [], category = null }){
     return (
         <section className="blog_section">
             <div className="section_header">
-                <span className="section_title">Blog Posts</span>
+                <span className="section_title">{ formattedCategory }</span>
             </div>
 
             <div className="section_loop">
