@@ -14,8 +14,11 @@
     "gray-matter": "^4.0.3",
     "marked": "^18.4.1",
     "next": "16.5.0",
+    "prismjs": "^1.30.0",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
