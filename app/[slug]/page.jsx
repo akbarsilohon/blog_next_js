@@ -16,7 +16,11 @@ export default function SingleContent({ params }){
                     <RenderPageByTypeContent params={params} />
                 </Suspense>
             </div>
-            <div className="singular_sidebar"></div>
+            <div className="singular_sidebar">
+                <Suspense fallback={<SidebarNewPostsSkeleton jumlah={5} />}>
+                    <SidebarNewPosts recentPosts={recentPosts}/>
+                </Suspense>
+            </div>
         </div>
     );
 }

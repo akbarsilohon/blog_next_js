@@ -2,6 +2,7 @@ import Link from "next/link";
 import {urlize, myCustomDate} from '@/components/Herpers';
 import Image from "next/image";
 import PostModernContent from '@/components/TheContent';
+import SharePost from '@/components/SharePost';
 
 export function SingularPage({config, post, related = null }){
     return (
@@ -69,6 +70,33 @@ export function SingularPage({config, post, related = null }){
 
                 <PostModernContent content={post.rawContent} />
             </article>
+
+            {post.type == 'post' && (
+                <>
+                    <SharePost title={post.title} />
+                    {related.length > 0 && (
+                        <div className="relatedContainer">
+                            <span className="related_section">Baca Juga</span>
+                            <div className="relatedLoop">
+                                {related.map((rel, index) => (
+                                    <Link key={rel.slug} href={`/${rel.slug}`} aria-label={`Baca juga: ${rel.title}`} className="relatedItem">
+                                        <div className="relatedThumb_cover">
+                                            <Image 
+                                                src={rel.thumbnail}
+                                                alt={rel.title}
+                                                className="relatedThumb"
+                                                width={400}
+                                                height={200}
+                                            />
+                                        </div>
+                                        <h3 className="relatedTitle">{rel.title}</h3>
+                                    </Link>
+                                ))}
+                            </div>
+                        </div>
+                    )}
+                </>
+            )}
         </>
     );
 }
@@ -131,6 +159,51 @@ export function SingularPageSkeleton(){
                 <span className="myskeleton pw100percen"></span>
                 <span className="myskeleton pw100percen"></span>
                 <span className="myskeleton pw40percen"></span>
+            </div>
+        </div>
+    );
+}
+
+export function SidebarNewPosts({recentPosts}){
+    return (
+        <div className="sideRecent">
+            <span className="sideRecentSection">Terbaru</span>
+            <div className="sideRecentLoop">
+                {recentPosts.map((item, index) => (
+                    <Link key={index} href={`/${item.slug}`} aria-label={`Update terbaru: ${item.title}`} className="sideReItem">
+                        <div className="sideReCover">
+                            <Image src={item.thumbnail} alt={item.title} width={200} height={200} className="sideReThumb"/>
+                        </div>
+                        <div className="sideReBody">
+                            <time dateTime={item.date} className="sideReDate">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" height="20px" width="20px">
+                                    <path d="M6.22,11.29Q6,11.07 6,10.75t0.21-0.54T6.75,10t0.54,0.21T7.5,10.75T7.29,11.28T6.75,11.5T6.22,11.29Zm3.25,0q-0.22-0.21-0.22-0.53t0.21-0.54T10,10t0.54,0.21t0.22,0.53t-0.21,0.54T10,11.5T9.47,11.29Zm3.25,0q-0.22-0.21-0.22-0.53t0.21-0.54T13.25,10t0.54,0.21T14,10.75t-0.21,0.54T13.25,11.5t-0.54-0.21ZM4.5,18q-0.62,0-1.06-0.45T3,16.5V5.5Q3,4.9 3.44,4.45T4.5,4H6V2H7.5V4h5V2H14V4h1.5q0.62,0 1.06,0.45T17,5.5v11q0,0.6-0.44,1.05T15.5,18H4.5Zm0-1.5h11V9H4.5v7.5Zm0-9h11v-2H4.5v2Zm0,0v-2v2Z"/>
+                                </svg> {myCustomDate(item.date)}
+                            </time>
+                            <h4 className="sideReTitle">{item.title}</h4>
+                        </div>
+                    </Link>
+                ))}
+            </div>
+        </div>
+    )
+}
+
+export function SidebarNewPostsSkeleton({jumlah=5}){
+    return (
+        <div className="sideRecent">
+            <span className="myskeleton siw60h25"></span>
+            <div className="sideRecentLoop">
+                {Array.from({ length: jumlah }, (_, index) => (
+                    <div key={index} className="sideReItem">
+                        <div className="myskeleton sideReCover"></div>
+                        <div className="sideReBody">
+                            <span className="myskeleton sideDatesk"></span>
+                            <span className="myskeleton sideSkTiro"></span>
+                            <span className="myskeleton inisebelahaja"></span>
+                        </div>
+                    </div>
+                ))}
             </div>
         </div>
     );
