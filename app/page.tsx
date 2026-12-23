@@ -1,3 +1,4 @@
+import { Metadata } from "next";
 import { KonfigurasiSitus } from '@/libs/Option';
 import { Hero } from '@/components/home/Hero';
 import { HomeRecentPosts, HomeRecentPostSkeleton } from '@/components/home/RecentPosts';
@@ -20,4 +21,17 @@ export default function Home(){
       )}
     </>
   );
+}
+
+export const metadata: Metadata = {
+  title: `${config.namaSitus} ${config.separator} ${config.tagLine}`,
+  description: config.homeDeskripsi,
+  alternates: {
+    canonical: `${config.baseUrl}`,
+  },
+  openGraph: {
+    title: `${config.namaSitus} ${config.separator} ${config.tagLine}`,
+    description: config.homeDeskripsi,
+    images: [`${config.baseUrl}/${config.ogImage}`],
+  }
 }

@@ -53,3 +53,60 @@ async function RenderPageByTypeContent({ params }){
 
     notFound();
 }
+
+
+export async function generateMetadata({ params }){
+    const { slug } = await params;
+    const post = getPostBySlug(slug);
+    const config = KonfigurasiSitus();
+
+    if (post) {
+        const ogImage = post.thumbnail || config.ogImage || '';
+
+        return {
+            title: `${post.title} ${config.separator} ${config.namaSitus}`,
+            description: post.description,
+            alternates: {
+                canonical: `${config.baseUrl}/${post.slug}`,
+            },
+            openGraph: {
+                title: `${post.title} ${config.separator} ${config.namaSitus}`,
+                description: post.description,
+                url: `${config.baseUrl}/${post.slug}`,
+                type: 'article',
+                publishedTime: post.date,
+                modifiedTime: post.updatedAt || post.date,
+                images: ogImage ? [ogImage] : [],
+            },
+        }
+    }
+
+    const page = getPageBySlug(slug);
+    if (page) {
+        const ogImage = config.ogImage || '';
+        
+        return {
+            title: `${page.title} ${config.separator} ${config.namaSitus}`,
+            description: page.description,
+            alternates: {
+                canonical: `${config.baseUrl}/${page.slug}`,
+            },
+            openGraph: {
+                title: `${page.title} ${config.separator} ${config.namaSitus}`,
+                description: page.description,
+                url: `${config.baseUrl}/${page.slug}`,
+                type: 'website',
+                images: ogImage ? [ogImage] : [],
+            },
+        }
+    }
+
+    return {
+        title: 'Halaman Tidak Ditemukan',
+        description: 'Konten yang kamu cari tidak ditemukan.',
+        robots: {
+            index: false,
+            follow: false,
+        },
+    };
+}
