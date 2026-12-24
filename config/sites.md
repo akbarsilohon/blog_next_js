@@ -2,7 +2,7 @@
 namaSitus: "Blog NextJs"
 tagLine: "Tutorial NextJs By Silohon"
 separator: "|"
-baseUrl: "https://www.silohon.com"
+baseUrl: "http://localhost:3000"
 homeDeskripsi: "Situs ini adalah hasil belajar bareng di silohon.com"
 ogImage: "/sites/og-image.jpg"
 avatar: "/sites/avatar.webp"

@@ -431,3 +431,42 @@ img{
         grid-template-columns: 1fr;
     }
 }
+
+
+/* 404 Not Found ==================== */
+.notoundContainer{
+    display: block;
+    background-color: var(--bg-card);
+    padding: 4rem 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+.iconNotFounf{
+    font-size: 60px;
+    color: var(--text-muted);
+}
+.notFountTitle{
+    font-size: 40px;
+    color: var(--accent);
+}
+.notFoundText{
+    display: block;
+    font-size: var(--text-lg);
+    line-height: var(--leading-relaxed);
+    color: var(--text-secondary);
+    font-style: italic;
+    text-align: center;
+}
+.notFoundLink{
+    transition: var(--transition-normal);
+    width: max-content;
+    padding: var(--space-2) var(--space-4);
+    font-size: var(--text-sm);
+    background-color: var(--color-primary);
+    color: var(--color-text-inverse);
+    margin-top: 10px;
+    border-radius: var(--radius-md);
+}
